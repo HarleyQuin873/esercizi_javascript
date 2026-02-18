@@ -1,0 +1,11 @@
+# Ignora file C
+*.c
+
+# Ignora node modules
+node_modules/
+
+# Ignora cartella VS Code
+.vscode/
+
+# Ignora file di log
+*.log
